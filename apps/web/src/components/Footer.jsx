@@ -47,10 +47,12 @@ const Footer = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
                     {/* Column 1 - Brand */}
                     <div>
-                        <div className="flex items-center space-x-2 mb-4">
-                            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
-                                <span className="text-white font-bold text-xl">H</span>
-                            </div>
+                        <div className="flex items-center space-x-3 mb-4">
+                            <img
+                                src="/src/assets/images/logo.jpg"
+                                alt="Hustle Digital Studio Logo"
+                                className="w-[40px] h-[40px] rounded-[10px] object-cover"
+                            />
                             <span className="text-white font-bold text-xl">Hustle Digital Studio</span>
                         </div>
                         <p className="text-gray-400 mb-6 text-sm">
